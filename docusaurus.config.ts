@@ -7,10 +7,6 @@ const config: Config = {
   tagline: 'Área Business Intelligence — CNE · Sistema Electoral',
   favicon: 'img/favicon.ico',
 
-  future: {
-    v4: true,
-  },
-
   url: 'https://your-docusaurus-site.example.com',
   baseUrl: '/',
 
@@ -31,6 +27,18 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           routeBasePath: 'docs',
+          /** Versión estable por defecto en `/docs/...` (la carpeta `docs/` es la rama “Próxima” en `/docs/next/...`). */
+          lastVersion: '1.0.0',
+          /** Etiquetas del selector de versiones (navbar). */
+          versions: {
+            current: {
+              label: 'Próxima',
+              path: 'next',
+            },
+            '1.0.0': {
+              label: '1.0.0',
+            },
+          },
         },
         blog: false,
         theme: {
@@ -52,10 +60,14 @@ const config: Config = {
       },
       items: [
         {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
+          type: 'doc',
+          docId: 'intro',
           position: 'left',
           label: 'Documentación',
+        },
+        {
+          type: 'docsVersionDropdown',
+          position: 'right',
         },
       ],
     },

@@ -1,0 +1,9 @@
+{
+  "label": "Guías",
+  "position": 4,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "description": "Guías y manuales: bases de datos, aplicación y buenas prácticas operativas."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "label": "Consultas SQL",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "description": "Colección de consultas SQL usadas en el sistema."
+  }
+}
+

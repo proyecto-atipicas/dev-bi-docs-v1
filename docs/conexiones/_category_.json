@@ -1,0 +1,8 @@
+{
+  "label": "Conexiones",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Documentación de conexiones y usuarios bases de datos y aplicacion"
+  }
+}
